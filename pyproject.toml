@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "crawlclick"
+version = "0.1.0"
+description = "CrawlClick SDK: partner decisions and receipts, conversion postbacks, AI crawler verification (registry, IP ranges, Web Bot Auth, FCrDNS) and the publisher integration check."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.10"
+authors = [{ name = "CrawlClick" }]
+keywords = ["crawlclick", "ai-crawlers", "web-bot-auth", "rfc9421", "gptbot", "bot-verification", "sponsored", "advertising"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Typing :: Typed",
+]
+dependencies = ["cryptography>=42"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
+
+[project.urls]
+Homepage = "https://www.crawlclick.com"
+Documentation = "https://docs.crawlclick.com"
+Source = "https://github.com/crawlclick/crawlclick-python"
+Issues = "https://github.com/crawlclick/crawlclick-python/issues"
+Changelog = "https://github.com/crawlclick/crawlclick-python/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/crawlclick"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/crawlclick", "tests", "examples", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "BLE", "SIM", "RUF"]
+ignore = ["UP031"]  # the RFC 9421 and RFC 7638 strings are kept byte-for-byte as the docs write them
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["src/crawlclick"]

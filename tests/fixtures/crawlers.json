@@ -1,0 +1,489 @@
+{
+  "agents": [
+    {
+      "ad_eligible": true,
+      "docs": "https://developers.openai.com/api/docs/bots",
+      "id": "chatgpt-user",
+      "ip_range_source": "https://openai.com/chatgpt-user.json",
+      "key_directory": null,
+      "phase": "user_live",
+      "product": "ChatGPT-User",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": true,
+      "ua_match": [
+        "chatgpt-user"
+      ],
+      "vendor": "OpenAi"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://developers.openai.com/api/docs/bots",
+      "id": "oai-searchbot",
+      "ip_range_source": "https://openai.com/searchbot.json",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "OAI-SearchBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": true,
+      "ua_match": [
+        "oai-searchbot"
+      ],
+      "vendor": "OpenAi"
+    },
+    {
+      "ad_eligible": false,
+      "docs": "https://developers.openai.com/api/docs/bots",
+      "id": "gptbot",
+      "ip_range_source": "https://openai.com/gptbot.json",
+      "key_directory": null,
+      "phase": "training",
+      "product": "GPTBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "gptbot"
+      ],
+      "vendor": "OpenAi"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "id": "perplexity-user",
+      "ip_range_source": "https://www.perplexity.com/perplexity-user.json",
+      "key_directory": null,
+      "phase": "user_live",
+      "product": "Perplexity-User",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "perplexity-user"
+      ],
+      "vendor": "Perplexity"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "id": "perplexitybot",
+      "ip_range_source": "https://www.perplexity.com/perplexitybot.json",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "PerplexityBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "perplexitybot"
+      ],
+      "vendor": "Perplexity"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://support.claude.com/en/articles/8896518",
+      "id": "claude-user",
+      "ip_range_source": "https://claude.com/crawling/bots.json",
+      "key_directory": null,
+      "phase": "user_live",
+      "product": "Claude-User",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "claude-user"
+      ],
+      "vendor": "Anthropic"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://support.claude.com/en/articles/8896518",
+      "id": "claude-searchbot",
+      "ip_range_source": "https://claude.com/crawling/bots.json",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "Claude-SearchBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "claude-searchbot"
+      ],
+      "vendor": "Anthropic"
+    },
+    {
+      "ad_eligible": false,
+      "docs": "https://support.claude.com/en/articles/8896518",
+      "id": "claudebot",
+      "ip_range_source": "https://claude.com/crawling/bots.json",
+      "key_directory": null,
+      "phase": "training",
+      "product": "ClaudeBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "claudebot",
+        "anthropic-ai"
+      ],
+      "vendor": "Anthropic"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "id": "google-cloudvertexbot",
+      "ip_range_source": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "key_directory": null,
+      "phase": "user_live",
+      "product": "Google-CloudVertexBot",
+      "rdns_suffixes": [
+        ".google.com",
+        ".googlebot.com"
+      ],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "google-cloudvertexbot"
+      ],
+      "vendor": "Google"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "id": "googleother",
+      "ip_range_source": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "GoogleOther",
+      "rdns_suffixes": [
+        ".google.com",
+        ".googlebot.com"
+      ],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "googleother"
+      ],
+      "vendor": "Google"
+    },
+    {
+      "ad_eligible": false,
+      "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot",
+      "id": "googlebot",
+      "ip_range_source": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "Googlebot",
+      "rdns_suffixes": [
+        ".googlebot.com",
+        ".google.com"
+      ],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "googlebot"
+      ],
+      "vendor": "Google"
+    },
+    {
+      "ad_eligible": false,
+      "docs": "https://www.bing.com/webmasters/help/how-to-verify-bingbot-3905dc26",
+      "id": "bingbot",
+      "ip_range_source": "https://www.bing.com/toolbox/bingbot.json",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "bingbot",
+      "rdns_suffixes": [
+        ".search.msn.com"
+      ],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "bingbot"
+      ],
+      "vendor": "Microsoft"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://support.apple.com/en-us/119829",
+      "id": "applebot",
+      "ip_range_source": "https://search.developer.apple.com/applebot.json",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "Applebot",
+      "rdns_suffixes": [
+        ".applebot.apple.com"
+      ],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "applebot"
+      ],
+      "vendor": "Apple"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://developer.amazon.com/amazonbot",
+      "id": "amazonbot",
+      "ip_range_source": "https://developer.amazon.com/amazonbot/ip-addresses/",
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "Amazonbot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "amazonbot"
+      ],
+      "vendor": "Amazon"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+      "id": "meta-externalfetcher",
+      "ip_range_source": null,
+      "key_directory": null,
+      "phase": "user_live",
+      "product": "meta-externalfetcher",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "meta-externalfetcher"
+      ],
+      "vendor": "Meta"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+      "id": "meta-externalagent",
+      "ip_range_source": null,
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "meta-externalagent",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "meta-externalagent"
+      ],
+      "vendor": "Meta"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot",
+      "id": "duckassistbot",
+      "ip_range_source": "https://duckduckgo.com/duckassistbot.json",
+      "key_directory": null,
+      "phase": "user_live",
+      "product": "DuckAssistBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "duckassistbot"
+      ],
+      "vendor": "DuckDuckGo"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://docs.mistral.ai",
+      "id": "mistralai-user",
+      "ip_range_source": null,
+      "key_directory": null,
+      "phase": "user_live",
+      "product": "MistralAI-User",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "mistralai-user"
+      ],
+      "vendor": "Mistral"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://about.you.com/youbot",
+      "id": "youbot",
+      "ip_range_source": null,
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "YouBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "youbot"
+      ],
+      "vendor": "You"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://cohere.com",
+      "id": "cohere-ai",
+      "ip_range_source": null,
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "cohere-ai",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "cohere-ai",
+        "cohere-training-data-crawler"
+      ],
+      "vendor": "Cohere"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://help.openai.com/en/articles/11845367-chatgpt-works-cloud-browser-allowlisting",
+      "id": "chatgpt-agent",
+      "ip_range_source": null,
+      "key_directory": "https://chatgpt.com/.well-known/http-message-signatures-directory",
+      "phase": "agentic",
+      "product": "ChatGPT agent",
+      "rdns_suffixes": [],
+      "signature_agent": "https://chatgpt.com",
+      "supports_signature": true,
+      "ua_match": [],
+      "vendor": "OpenAi"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+      "id": "google-agent",
+      "ip_range_source": "https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json",
+      "key_directory": "https://agent.bot.goog/.well-known/http-message-signatures-directory",
+      "phase": "agentic",
+      "product": "Google-Agent",
+      "rdns_suffixes": [
+        ".gae.googleusercontent.com",
+        ".google.com"
+      ],
+      "signature_agent": "https://agent.bot.goog",
+      "supports_signature": true,
+      "ua_match": [
+        "google-agent"
+      ],
+      "vendor": "Google"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://docs.parallel.ai/resources/crawler",
+      "id": "shapbot",
+      "ip_range_source": "https://docs.parallel.ai/resources/shapbot.json",
+      "key_directory": "https://shapbot.parallel.ai/.well-known/http-message-signatures-directory",
+      "phase": "search_index",
+      "product": "ShapBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": true,
+      "ua_match": [
+        "shapbot"
+      ],
+      "vendor": "Parallel"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://parallel.ai/parallel-web-systems-bots",
+      "id": "shap-user",
+      "ip_range_source": null,
+      "key_directory": "https://shap-user.parallel.ai/.well-known/http-message-signatures-directory",
+      "phase": "agentic",
+      "product": "Shap-User",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": true,
+      "ua_match": [
+        "shap-user"
+      ],
+      "vendor": "Parallel"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://crawler.exa.ai/",
+      "id": "exasearchbot",
+      "ip_range_source": null,
+      "key_directory": "https://crawler.exa.ai/.well-known/http-message-signatures-directory",
+      "phase": "search_index",
+      "product": "ExaSearchBot",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": true,
+      "ua_match": [
+        "exasearchbot"
+      ],
+      "vendor": "Exa"
+    },
+    {
+      "ad_eligible": true,
+      "docs": "https://crawler.exa.ai/",
+      "id": "exauser",
+      "ip_range_source": null,
+      "key_directory": "https://crawler.exa.ai/.well-known/http-message-signatures-directory",
+      "phase": "agentic",
+      "product": "ExaUser",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": true,
+      "ua_match": [
+        "exauser"
+      ],
+      "vendor": "Exa"
+    },
+    {
+      "ad_eligible": false,
+      "docs": "https://kagi.com/bot",
+      "id": "kagibot",
+      "ip_range_source": null,
+      "key_directory": null,
+      "phase": "search_index",
+      "product": "Kagibot",
+      "rdns_suffixes": [
+        ".kagibot.org"
+      ],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "kagibot"
+      ],
+      "vendor": "Kagi"
+    },
+    {
+      "ad_eligible": false,
+      "docs": "https://www.bytedance.com",
+      "id": "bytespider",
+      "ip_range_source": null,
+      "key_directory": null,
+      "phase": "training",
+      "product": "Bytespider",
+      "rdns_suffixes": [],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "bytespider"
+      ],
+      "vendor": "Bytedance"
+    },
+    {
+      "ad_eligible": false,
+      "docs": "https://commoncrawl.org/ccbot",
+      "id": "ccbot",
+      "ip_range_source": "https://index.commoncrawl.org/ccbot.json",
+      "key_directory": null,
+      "phase": "training",
+      "product": "CCBot",
+      "rdns_suffixes": [
+        ".crawl.commoncrawl.org"
+      ],
+      "signature_agent": null,
+      "supports_signature": false,
+      "ua_match": [
+        "ccbot"
+      ],
+      "vendor": "CommonCrawl"
+    }
+  ],
+  "last_reviewed": "2026-11-23"
+}
