@@ -14,11 +14,17 @@ The contract a transport must keep, because the retry rules depend on it:
 from __future__ import annotations
 
 import urllib.error
+from importlib.metadata import PackageNotFoundError, version
 import urllib.request
 from collections.abc import Callable, Iterable, Mapping
 from dataclasses import dataclass, field
 
-USER_AGENT = "crawlclick-python/0.1.0 (+https://github.com/crawlclick/crawlclick-python)"
+try:
+    _PACKAGE_VERSION = version("crawlclick")
+except PackageNotFoundError:  # source tree without an installed distribution
+    _PACKAGE_VERSION = "0+unknown"
+
+USER_AGENT = f"crawlclick-python/{_PACKAGE_VERSION} (+https://github.com/crawlclick/crawlclick-python)"
 
 
 class TransportError(OSError):
