@@ -70,3 +70,10 @@ def test_headers_are_case_insensitive_and_retry_after_is_lenient() -> None:
     assert h["RETRY-AFTER"].startswith("Wed") and "Retry-after" in h
     assert retry_after_seconds(h) == 0.0
     assert retry_after_seconds(Headers({"Retry-After": "-4"})) == 0.0
+
+
+def test_user_agent_version_matches_installed_package_metadata() -> None:
+    from importlib.metadata import version
+    from crawlclick._http import USER_AGENT
+
+    assert USER_AGENT.startswith(f"crawlclick-python/{version('crawlclick')} ")
