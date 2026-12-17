@@ -5,6 +5,14 @@ All notable changes to this package are recorded here. The format follows
 [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
+### Added
+
+- Trusted PyPI publishing workflow for version tags, with distribution validation and CHANGELOG release notes.
+
+### Changed
+
+- Derive the default HTTP User-Agent version from installed package metadata.
+
 ### Changed
 
 - CI now tests Python 3.14 and 3.15, and runs the test suite on macOS and Windows. Added 3.14 and 3.15 classifiers.
